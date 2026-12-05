@@ -6,4 +6,5 @@ set -e;D=$(dirname "$0");NEW=$1;OLD=$2
 node "$D/smoke.js" "$NEW"
 python3 "$D/browser.py" "$NEW"
 node "$D/feature22.js" "$NEW" 28
+node "$D/feature23.js" "$NEW" 28
 if [ -n "$OLD" ]; then node "$D/compare.js" "$OLD" "$NEW"; fi

@@ -6,7 +6,7 @@ function simSource(htmlPath){const s=fs.readFileSync(htmlPath,'utf8');const a=s.
 function load(htmlPath){const ctx=vm.createContext({console,Math,Date,JSON,setTimeout,clearTimeout,performance:{now:()=>Date.now()}});vm.runInContext(simSource(htmlPath),ctx,{filename:htmlPath});
  const run=code=>vm.runInContext(code,ctx);return{ctx,run,version:run('VERSION')};}
 // Volatile keys that can differ without the town being different (UI-only bookkeeping, version stamps).
-const VOLATILE=['stories','storySeq','stCaseSeen','alerts','ver','version','_brewSeen','_tvSeen'];
+const VOLATILE=['stories','storySeq','stCaseSeen','alerts','ver','version','_brewSeen','_tvSeen','_dp23'];
 // Per-town feature switches added by later versions (their presence alone isn't a gameplay change).
 const SWITCHES=['life22','life23','life24'];
 function fingerprint(G){const o=JSON.parse(G.run('serialize()'));for(const k of VOLATILE)delete o[k];if(o.cfg)for(const k of SWITCHES)delete o.cfg[k];return crypto.createHash('md5').update(JSON.stringify(o)).digest('hex');}

@@ -8,7 +8,7 @@ Humanaquarium is a people simulator of a small modern Midwest town called Sprung
 
 The owner is Mat (BOPware). He's not a coder: Claude is the lead developer. He tests on iPhone Safari and desktop Chrome, often playing side by side with his partner, each in their own town.
 
-**Current version: v0.22** (see `const VERSION` in `index.html`).
+**Current version: v0.23** (see `const VERSION` in `index.html`).
 
 ## How the project is laid out
 
@@ -48,21 +48,14 @@ The owner is Mat (BOPware). He's not a coder: Claude is the lead developer. He t
 **Done:**
 - v0.1–v0.21: the town, people, jobs, money, crime, prison, outfits, the books, map views, Stories (Brewing and Storylines), TV mode, the cast strip.
 - v0.22: weddings people attend, and childcare (including child services).
+- v0.23: trips and honeymoons (off-map, with postcards; following a traveler shows their empty house), camping, pets out and about (dog park, café patio, sitters and boarding, vet/groomer/obedience plans, personalities, lost pets, bites), starred pets in the cast strip, steadier pet numbers. Switches: `S.cfg.life23 = {trips, camping, pets}`.
 
 **Next:**
-1. **v0.23:**
-   - trips out of town (off-map, with postcards; the empty house shows on the map; the cast strip shows what they're doing on vacation), camping, honeymoons
-   - pets out in the world (dog park, owners meeting through their dogs)
-   - pet sitters and boarding
-   - owner-scheduled vet, grooming and training visits
-   - pet personalities (lost pets, bites, thieves)
-   - pets in the cast strip
-   - fix the pet population decline
-2. **v0.24: farm life.** Seasons, farmhouses (OK to add to existing saves if it can't corrupt them), harvest hiring, weather-driven harvests, pumpkin patch, hayrides, the corn maze, county fair ribbons, livestock.
-3. **Payoffs:**
+1. **v0.24: farm life.** Seasons, farmhouses (OK to add to existing saves if it can't corrupt them), harvest hiring, weather-driven harvests, pumpkin patch, hayrides, the corn maze, county fair ribbons, livestock.
+2. **Payoffs:**
    - "You started this" tags, a "while you were away" recap, the yearbook, optional challenges
    - **Re-ask Mat these three questions first:** trophies only, or in-game perks too? How often should recaps happen? Which yearbook awards does he want?
-4. **Sharing:** story cards, family tree, relationship web, "send my person to your town", a starter cast.
+3. **Sharing:** story cards, family tree, relationship web, "send my person to your town", a starter cast.
 
 **Backlog:**
 - business money balance (most businesses earn six figures a week; this is the only gameplay-changing item, so do it last and only if Mat wants it)

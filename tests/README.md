@@ -39,6 +39,12 @@ node tests/compare.js v0.21.html index.html 28 3,7,11 "S.cfg.life22={weddings:fa
 
 This must print `fingerprints identical on 3 of 3 seeds`. The v0.21 baseline used here includes the one-line crash fix from v0.22 (see the v0.22 notes), because unpatched v0.21 crashes on some seeds.
 
+## Switch-off test for v0.23
+
+```
+node tests/compare.js v0.22.html index.html 28 3,7,11 "S.cfg.life23={trips:false,camping:false,pets:false}"
+```
+
 ## Files
 
 | File | What it does |
@@ -51,6 +57,7 @@ This must print `fingerprints identical on 3 of 3 seeds`. The v0.21 baseline use
 | `fixtures/` | Old saves that must keep loading. |
 | `diffstate.js` | Shows exactly where two same-seed towns differ, when compare.js says they shouldn't. |
 | `feature22.js` | v0.22 check: weddings and childcare happen at sensible rates. |
+| `feature23.js` | v0.23 check: trips, camping, the dog park, sitters, lost pets and pet numbers. |
 | `builds/` | The source and patch for each build since v0.22 (`patchNN.py OLD.html NEW.html`), so any version can be rebuilt. |
 
 Baseline at v0.21:
